@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Mobarok Hossen | Data Analyst & ICT Specialist Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#06101B',
+              900: '#0B1C2D',
+              800: '#12283E',
+              700: '#1A3652',
+            },
+            gold: {
+              400: '#E5C35A',
+              500: '#D4AF37',
+              600: '#B59224',
+            },
+            royal: {
+              500: '#4169E1',
+              600: '#3154C4',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #06101B;
+      color: #F8FAFC;
+    }
+    .glass-card {
+      background: rgba(18, 40, 62, 0.55);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 55, 0.18);
+    }
+    .glass-card:hover {
+      border-color: rgba(212, 175, 55, 0.55);
+      transform: translateY(-3px);
+      transition: all 0.25s ease;
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #F3D97E 0%, #D4AF37 50%, #AA8418 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-navy-950/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-gold-500 text-navy-950 font-display font-extrabold flex items-center justify-center text-lg shadow-lg shadow-gold-500/20">
+          MH
+        </div>
+        <div>
+          <span class="font-display font-bold text-white tracking-tight block leading-none">Md. Mobarok Hossen</span>
+          <span class="text-[11px] text-gold-400 font-medium tracking-wider uppercase">Data Analyst</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-gold-400 transition">About</a>
+        <a href="#skills" class="hover:text-gold-400 transition">Skills & Syllabus</a>
+        <a href="#projects" class="hover:text-gold-400 transition">Projects</a>
+        <a href="#certificates" class="hover:text-gold-400 transition">NSDA Certificate</a>
+        <a href="#education" class="hover:text-gold-400 transition">Education</a>
+        <a href="#contact" class="hover:text-gold-400 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="openProjectModal()" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/15 text-xs font-semibold text-gold-400 border border-gold-500/30 transition">
+          <i class="fa-solid fa-cloud-arrow-up"></i> Upload Project
+        </button>
+        <a href="https://wa.me/8801311249555" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-xs sm:text-sm transition shadow-lg shadow-gold-500/20">
+          <i class="fa-brands fa-whatsapp text-base"></i> Hire Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(65,105,225,0.18),transparent_45%),radial-gradient(circle_at_bottom_left,rgba(212,175,55,0.12),transparent_45%)] pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/30 text-xs font-medium text-gold-400">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Diploma in ICT (Data Analytics) Trainee • NIYD, Savar, Dhaka
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            Hi, I'm <span class="gold-gradient">Md. Mobarok Hossen</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl text-slate-300 font-medium">
+            Data Analyst • Power BI & SQL Developer • NSDA Level-3 Certified ICT Professional
+          </p>
+
+          <p class="text-slate-400 leading-relaxed max-w-2xl">
+            Transforming raw datasets into actionable business intelligence using <strong class="text-white">Excel, Power Query, MySQL, Power BI (DAX), and Python</strong>. Government-certified under NSDA (BNQF Level-3) with a strong foundation in digital marketing, graphic design, and web development.
+          </p>
+
+          <!-- Social & Account Links Bar -->
+          <div class="pt-2">
+            <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3">Connect & Direct Profiles (Click to Open)</p>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.linkedin.com/in/md-mobarok-hossen-354173340?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0A66C2]/20 hover:bg-[#0A66C2] text-white border border-[#0A66C2]/50 text-sm font-medium transition">
+                <i class="fa-brands fa-linkedin text-lg"></i> LinkedIn
+              </a>
+              <a href="https://github.com/mobarok-71" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-white/20 text-sm font-medium transition">
+                <i class="fa-brands fa-github text-lg"></i> GitHub
+              </a>
+              <a href="https://www.facebook.com/mobarok.yusuf?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1877F2]/20 hover:bg-[#1877F2] text-white border border-[#1877F2]/50 text-sm font-medium transition">
+                <i class="fa-brands fa-facebook text-lg"></i> Facebook
+              </a>
+              <a href="https://youtube.com/@mobarokhossen-c4j?si=xv26ZpR3iZfxOvHY" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#FF0000]/20 hover:bg-[#FF0000] text-white border border-[#FF0000]/50 text-sm font-medium transition">
+                <i class="fa-brands fa-youtube text-lg"></i> YouTube
+              </a>
+              <a href="https://wa.me/8801311249555" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600 text-white border border-emerald-500/50 text-sm font-medium transition">
+                <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+              </a>
+              <a href="mailto:mobarokyusuf5@gmail.com" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold-500/20 hover:bg-gold-500 hover:text-navy-950 text-gold-400 border border-gold-500/50 text-sm font-medium transition">
+                <i class="fa-solid fa-envelope text-base"></i> Email
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg">
+            <div class="glass-card rounded-xl p-3.5 text-center">
+              <div class="font-display text-2xl font-extrabold text-gold-400">Level-3</div>
+              <div class="text-xs text-slate-400 mt-0.5">NSDA Certified</div>
+            </div>
+            <div class="glass-card rounded-xl p-3.5 text-center">
+              <div class="font-display text-2xl font-extrabold text-white">10+</div>
+              <div class="text-xs text-slate-400 mt-0.5">ICT Core Modules</div>
+            </div>
+            <div class="glass-card rounded-xl p-3.5 text-center">
+              <div class="font-display text-2xl font-extrabold text-emerald-400">100%</div>
+              <div class="text-xs text-slate-400 mt-0.5">Attendance Award</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Profile Photo Card -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-sm">
+            <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-gold-500 via-royal-500 to-gold-400 opacity-40 blur-xl"></div>
+            <div class="relative bg-navy-900 border-2 border-gold-500/50 rounded-3xl p-4 shadow-2xl">
+              <div class="aspect-[4/5] w-full overflow-hidden rounded-2xl bg-navy-800 relative">
+                <img
+                  src="profile.jpg"
+                  onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Md+Mobarok+Hossen&background=0B1C2D&color=D4AF37&size=512&bold=true';"
+                  alt="Md. Mobarok Hossen"
+                  class="w-full h-full object-cover object-top"
+                />
+                <div class="absolute bottom-3 left-3 right-3 bg-navy-950/90 backdrop-blur-md border border-gold-500/30 rounded-xl p-3 flex items-center justify-between">
+                  <div>
+                    <p class="text-xs font-bold text-white">Md. Mobarok Hossen</p>
+                    <p class="text-[11px] text-gold-400">Savar, Dhaka • Chapainawabganj</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-300 text-[11px] font-semibold border border-emerald-500/30">
+                    Available
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Personal Information -->
+  <section id="about" class="py-16 border-t border-white/10 bg-navy-900/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Curriculum Vitae Summary</span>
+          <h2 class="font-display text-3xl font-bold text-white mt-1">About Me & Personal Profile</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Dedicated, punctual, and analytical professional combining government-certified ICT expertise with modern data analytics.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <!-- Career Objective -->
+        <div class="glass-card rounded-2xl p-6 lg:col-span-2 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center">
+                <i class="fa-solid fa-bullseye text-lg"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-white">Career Objective</h3>
+            </div>
+            <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+              To obtain a challenging position in Data Analysis, MIS, or ICT Operations that provides opportunities for continuous growth and allows me to apply my technical skills in <span class="text-gold-400 font-medium">Excel, SQL, Power BI, Python, and Digital Management</span> to drive data-informed organizational success.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 mt-6 pt-6 border-t border-white/10 text-sm">
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-location-dot text-gold-400 mt-1"></i>
+              <div>
+                <span class="text-slate-400 block text-xs">Permanent Address</span>
+                <span class="text-white font-medium">Sagroil, Akkelpur, Gomastapur, Chapainawabganj</span>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-building-columns text-gold-400 mt-1"></i>
+              <div>
+                <span class="text-slate-400 block text-xs">Current Training Campus</span>
+                <span class="text-white font-medium">National Institute of Youth Development (NIYD), Savar, Dhaka</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Details -->
+        <div class="glass-card rounded-2xl p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-royal-500/20 text-royal-500 flex items-center justify-center">
+              <i class="fa-solid fa-id-card text-lg"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">Personal Details</h3>
+          </div>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex justify-between border-b border-white/5 pb-2">
+              <span class="text-slate-400">Father's Name:</span>
+              <span class="text-white font-medium">Md. Anikul Islam</span>
+            </li>
+            <li class="flex justify-between border-b border-white/5 pb-2">
+              <span class="text-slate-400">Mother's Name:</span>
+              <span class="text-white font-medium">Mst. Tajkera Begum</span>
+            </li>
+            <li class="flex justify-between border-b border-white/5 pb-2">
+              <span class="text-slate-400">Date of Birth:</span>
+              <span class="text-white font-medium">10 Nov 2004</span>
+            </li>
+            <li class="flex justify-between border-b border-white/5 pb-2">
+              <span class="text-slate-400">Blood Group:</span>
+              <span class="text-gold-400 font-bold">O+</span>
+            </li>
+            <li class="flex justify-between border-b border-white/5 pb-2">
+              <span class="text-slate-400">Nationality:</span>
+              <span class="text-white font-medium">Bangladeshi</span>
+            </li>
+            <li class="flex justify-between">
+              <span class="text-slate-400">Languages:</span>
+              <span class="text-white font-medium">Bangla & English</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & NIYD Diploma in ICT Syllabus Section -->
+  <section id="skills" class="py-16 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-400">NIYD Diploma in ICT (Data Analytics)</span>
+          <h2 class="font-display text-3xl font-bold text-white mt-1">Technical Skills & Course Syllabus</h2>
+          <p class="text-sm text-slate-400 mt-1">Duration: 07 September 2026 – 06 March 2027 (6 Months, 600 Working Sessions)</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2 bg-navy-900 p-1.5 rounded-xl border border-white/10">
+          <button onclick="filterSkills('all')" id="btn-all" class="skill-tab px-3.5 py-2 rounded-lg text-xs font-semibold bg-gold-500 text-navy-950 transition">
+            All Modules (10)
+          </button>
+          <button onclick="filterSkills('sem1')" id="btn-sem1" class="skill-tab px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">
+            1st Semester (ICT 101–105)
+          </button>
+          <button onclick="filterSkills('sem2')" id="btn-sem2" class="skill-tab px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">
+            2nd Semester (ICT 201–205)
+          </button>
+        </div>
+      </div>
+
+      <!-- Core Data Analyst Icon Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 mb-10">
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-solid fa-file-excel text-2xl text-emerald-400"></i>
+          <span class="text-xs font-semibold text-white">MS Excel</span>
+        </div>
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-solid fa-gears text-2xl text-amber-400"></i>
+          <span class="text-xs font-semibold text-white">Power Query</span>
+        </div>
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-solid fa-database text-2xl text-sky-400"></i>
+          <span class="text-xs font-semibold text-white">MySQL / SQL</span>
+        </div>
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-solid fa-chart-column text-2xl text-yellow-400"></i>
+          <span class="text-xs font-semibold text-white">Power BI & DAX</span>
+        </div>
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-brands fa-python text-2xl text-blue-400"></i>
+          <span class="text-xs font-semibold text-white">Python & Pandas</span>
+        </div>
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-solid fa-square-root-variable text-2xl text-purple-400"></i>
+          <span class="text-xs font-semibold text-white">Statistics</span>
+        </div>
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-solid fa-robot text-2xl text-rose-400"></i>
+          <span class="text-xs font-semibold text-white">ML & AI Auto</span>
+        </div>
+        <div class="glass-card rounded-xl p-3.5 flex flex-col items-center text-center gap-2">
+          <i class="fa-solid fa-pen-nib text-2xl text-pink-400"></i>
+          <span class="text-xs font-semibold text-white">Design & SEO</span>
+        </div>
+      </div>
+
+      <!-- Syllabus Modules Grid -->
+      <div id="syllabus-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- ICT-101 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem1">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-gold-500/15 text-gold-400 text-xs font-bold">ICT-101 • 8 Days</span>
+            <i class="fa-solid fa-computer text-gold-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">ICT Fundamentals</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Computer Architecture (CPU, RISC/CISC, Memory), Operating Systems, Number Systems, Networking, LAN/Internet & Cyber Security Fundamentals.
+          </p>
+        </div>
+
+        <!-- ICT-102 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem1">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 text-xs font-bold">ICT-102 • 20 Days</span>
+            <i class="fa-solid fa-file-excel text-emerald-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Data Analysis with Excel</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            XLOOKUP, INDEX+MATCH, SUMIFS/COUNTIFS, Data Cleaning, Power Query (Merge/Append), PivotTables, Slicers, KPI Cards & Executive Dashboards.
+          </p>
+        </div>
+
+        <!-- ICT-103 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem1">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-sky-500/15 text-sky-400 text-xs font-bold">ICT-103 • 15 Days</span>
+            <i class="fa-solid fa-database text-sky-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Database Management System</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            MySQL DDL/DML, Primary/Foreign Keys, INNER/LEFT/RIGHT JOINs, CASE WHEN, Subqueries, CTEs (WITH), Window Functions (RANK, LAG, LEAD) & Power BI Integration.
+          </p>
+        </div>
+
+        <!-- ICT-104 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem1">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-yellow-500/15 text-yellow-400 text-xs font-bold">ICT-104 • 15 Days</span>
+            <i class="fa-solid fa-chart-pie text-yellow-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Data Visualization with Power BI</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Power Query ETL, Star/Snowflake Data Modeling, Date Tables, DAX (CALCULATE, FILTER, Time Intelligence YoY/MoM), Interactive Visuals & Power BI Service.
+          </p>
+        </div>
+
+        <!-- ICT-105 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem1">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-pink-500/15 text-pink-400 text-xs font-bold">ICT-105 • 10 Days</span>
+            <i class="fa-solid fa-palette text-pink-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Professional Content Management</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Adobe Photoshop & Illustrator (Vector Trace, Branding, Business Cards, Banners), Social Media & YouTube Marketing, On-Page SEO & Freelancing.
+          </p>
+        </div>
+
+        <!-- ICT-201 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem2">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-blue-500/15 text-blue-400 text-xs font-bold">ICT-201 • 15 Days</span>
+            <i class="fa-brands fa-python text-blue-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Python, NumPy & Pandas</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Python Programming for Data Analytics, NumPy Array Operations, Pandas DataFrames, Data Wrangling, Exploratory Data Analysis (EDA) & Automation.
+          </p>
+        </div>
+
+        <!-- ICT-202 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem2">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-purple-500/15 text-purple-400 text-xs font-bold">ICT-202 • 12 Days</span>
+            <i class="fa-solid fa-chart-line text-purple-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Statistics for Data Analysis</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Descriptive & Inferential Statistics, Probability Distributions, Hypothesis Testing, Correlation, Regression Analysis & Quantitative Decision Making.
+          </p>
+        </div>
+
+        <!-- ICT-203 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem2">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-rose-500/15 text-rose-400 text-xs font-bold">ICT-203 • 7 Days</span>
+            <i class="fa-solid fa-brain text-rose-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Machine Learning & AI Automation</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Supervised & Unsupervised Learning Concepts, Predictive Modeling, Feature Engineering & AI-assisted Data Workflow Automation.
+          </p>
+        </div>
+
+        <!-- ICT-204 & ICT-205 -->
+        <div class="skill-card glass-card rounded-2xl p-6" data-sem="sem2">
+          <div class="flex items-center justify-between mb-3">
+            <span class="px-2.5 py-1 rounded-md bg-teal-500/15 text-teal-400 text-xs font-bold">ICT-204 & 205 • 15 Days</span>
+            <i class="fa-solid fa-screwdriver-wrench text-teal-400 text-xl"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">System Troubleshooting & Business English</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Hardware/Software Diagnostics, System Maintenance, Professional Workplace Communication, Presentation & Client Reporting in English.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section with Upload/Add Feature -->
+  <section id="projects" class="py-16 border-t border-white/10 bg-navy-900/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Portfolio & Practical Works</span>
+          <h2 class="font-display text-3xl font-bold text-white mt-1">Featured Data Analytics Projects</h2>
+          <p class="text-sm text-slate-400 mt-1">Click any project icon to view repository/files, or upload new projects directly.</p>
+        </div>
+
+        <button onclick="openProjectModal()" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm transition shadow-lg shadow-gold-500/20 self-start sm:self-auto">
+          <i class="fa-solid fa-plus"></i> Upload / Add New Project
+        </button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
+        <!-- Default Projects rendered via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- NSDA Government Certificate Section -->
+  <section id="certificates" class="py-16 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Government Verified Credential</span>
+        <h2 class="font-display text-3xl font-bold text-white mt-1">National Skills Certificate (NSDA)</h2>
+      </div>
+
+      <div class="glass-card rounded-3xl p-6 sm:p-8 border-2 border-gold-500/40 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-semibold">
+              <i class="fa-solid fa-circle-check"></i> Verified BNQF Level-3 Certification
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">
+              Computer Operation, Level-3 (360 Hours)
+            </h3>
+            <p class="text-sm text-slate-300">
+              Issued by <strong class="text-gold-400">National Skills Development Authority (NSDA)</strong>, Prime Minister's Office, Government of the People's Republic of Bangladesh.
+            </p>
+
+            <div class="bg-navy-950/70 rounded-2xl p-4 border border-white/10 space-y-2.5 text-xs sm:text-sm">
+              <div class="flex justify-between">
+                <span class="text-slate-400">Serial No:</span>
+                <span class="font-mono font-bold text-gold-400">NSC-ICT-CO-L3-027811</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Registration No:</span>
+                <span class="font-mono font-bold text-white">REG-ICT-CO-L3-022119</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Result Published:</span>
+                <span class="text-white font-medium">09-05-2026</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Valid Until:</span>
+                <span class="text-emerald-400 font-medium">08-05-2031</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <h4 class="text-sm font-bold uppercase tracking-wider text-gold-400 mb-4">
+              8 Certified Units of Competency
+            </h4>
+            <div class="grid sm:grid-cols-2 gap-3 text-sm">
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Carryout Communication with Clients</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Comply to Ethical Standards in ICT</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Operate a Personal Computer</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Practice OSH Standard in ICT</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Prepare Document Using Word Processor</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Prepare a Presentation</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Prepare a Spreadsheet</span>
+              </div>
+              <div class="flex items-center gap-3 bg-navy-950/50 p-3 rounded-xl border border-white/5">
+                <i class="fa-solid fa-square-check text-gold-400"></i>
+                <span class="text-slate-200">Use and Manage Digital Resources</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education, Training & Awards -->
+  <section id="education" class="py-16 border-t border-white/10 bg-navy-900/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10">
+        
+        <!-- Academic Education -->
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Academic Background</span>
+          <h2 class="font-display text-2xl font-bold text-white mt-1 mb-6">Educational Qualifications</h2>
+          <div class="space-y-4">
+            <div class="glass-card rounded-2xl p-5">
+              <div class="flex justify-between items-start gap-2">
+                <div>
+                  <h3 class="font-bold text-white text-base">Diploma in ICT (Data Analytics)</h3>
+                  <p class="text-sm text-gold-400">National Institute of Youth Development (NIYD), Savar, Dhaka</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 text-xs font-semibold">2026–2027</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-2">6-Month Residential Professional Diploma • Ministry of Youth & Sports</p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+              <div class="flex justify-between items-start gap-2">
+                <div>
+                  <h3 class="font-bold text-white text-base">Higher Secondary Certificate (HSC) — Science</h3>
+                  <p class="text-sm text-slate-300">Rohanpur Yusuf Ali Govt. College (Rajshahi Board)</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-md bg-gold-500/15 text-gold-400 text-xs font-bold">GPA 4.67 / 5.00</span>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+              <div class="flex justify-between items-start gap-2">
+                <div>
+                  <h3 class="font-bold text-white text-base">Secondary School Certificate (SSC) — Science</h3>
+                  <p class="text-sm text-slate-300">Lebudanga High School (Rajshahi Board)</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-md bg-gold-500/15 text-gold-400 text-xs font-bold">GPA 3.50 / 5.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Trainings & Awards -->
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Skills & Recognition</span>
+          <h2 class="font-display text-2xl font-bold text-white mt-1 mb-6">Trainings & Achievements</h2>
+          <div class="space-y-4">
+            <div class="glass-card rounded-2xl p-5">
+              <h3 class="font-bold text-white text-base flex items-center gap-2">
+                <i class="fa-solid fa-laptop-code text-gold-400"></i> Freelancing Training Course (2026)
+              </h3>
+              <p class="text-xs text-slate-300 mt-1">E-Learning & Earning Ltd. (Chapainawabganj Branch) • 3 Months</p>
+              <p class="text-xs text-slate-400 mt-1">Topics: Digital Marketing, Web Development, Graphic Design</p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+              <h3 class="font-bold text-white text-base flex items-center gap-2">
+                <i class="fa-solid fa-language text-gold-400"></i> English Language & Computer Training (2025)
+              </h3>
+              <p class="text-xs text-slate-300 mt-1">Chapainawabganj Technical Training Center (TTC) • 3 Months Each</p>
+              <p class="text-xs text-slate-400 mt-1">Spoken English, Grammar, Listening, Reading, Writing & MS Office Suite</p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5 border-gold-500/30">
+              <h3 class="font-bold text-gold-400 text-base flex items-center gap-2 mb-2">
+                <i class="fa-solid fa-trophy"></i> Awards & Honors
+              </h3>
+              <ul class="space-y-1.5 text-xs text-slate-300">
+                <li><i class="fa-solid fa-award text-gold-400 mr-1.5"></i> <strong>100% Attendance Award</strong> — Dept. of English, Chapainawabganj TTC</li>
+                <li><i class="fa-solid fa-clock text-gold-400 mr-1.5"></i> <strong>Perfectionist in Punctuality Award</strong> — Chapainawabganj TTC</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Connect & Social Hub -->
+  <section id="contact" class="py-16 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Direct Contact & Social Hub</span>
+        <h2 class="font-display text-3xl font-bold text-white mt-1">Let's Connect & Collaborate</h2>
+        <p class="text-sm text-slate-400 mt-2">
+          Click on any card below to directly visit my profile, message me on WhatsApp, or send an email.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/md-mobarok-hossen-354173340?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 flex items-center gap-4 group">
+          <div class="w-12 h-12 rounded-xl bg-[#0A66C2]/20 text-[#0A66C2] group-hover:bg-[#0A66C2] group-hover:text-white flex items-center justify-center text-2xl transition">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </div>
+          <div class="overflow-hidden">
+            <h3 class="font-bold text-white text-sm">LinkedIn Profile</h3>
+            <p class="text-xs text-slate-400 truncate">md-mobarok-hossen-354173340</p>
+            <span class="text-[11px] text-gold-400 font-medium inline-flex items-center gap-1 mt-1">
+              Open Profile <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/mobarok-71" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 flex items-center gap-4 group">
+          <div class="w-12 h-12 rounded-xl bg-white/10 text-white group-hover:bg-white group-hover:text-navy-950 flex items-center justify-center text-2xl transition">
+            <i class="fa-brands fa-github"></i>
+          </div>
+          <div class="overflow-hidden">
+            <h3 class="font-bold text-white text-sm">GitHub Repositories</h3>
+            <p class="text-xs text-slate-400 truncate">github.com/mobarok-71</p>
+            <span class="text-[11px] text-gold-400 font-medium inline-flex items-center gap-1 mt-1">
+              View Code & Dashboards <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/8801311249555" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 flex items-center gap-4 group">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 group-hover:bg-emerald-500 group-hover:text-white flex items-center justify-center text-2xl transition">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div class="overflow-hidden">
+            <h3 class="font-bold text-white text-sm">WhatsApp Direct</h3>
+            <p class="text-xs text-slate-400 truncate">+880 1311-249555</p>
+            <span class="text-[11px] text-emerald-400 font-medium inline-flex items-center gap-1 mt-1">
+              Start Chat <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:mobarokyusuf5@gmail.com" class="glass-card rounded-2xl p-5 flex items-center gap-4 group">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/20 text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 flex items-center justify-center text-2xl transition">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="overflow-hidden">
+            <h3 class="font-bold text-white text-sm">Email Address</h3>
+            <p class="text-xs text-slate-400 truncate">mobarokyusuf5@gmail.com</p>
+            <span class="text-[11px] text-gold-400 font-medium inline-flex items-center gap-1 mt-1">
+              Send Email <i class="fa-solid fa-paper-plane text-[10px]"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/mobarok.yusuf?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 flex items-center gap-4 group">
+          <div class="w-12 h-12 rounded-xl bg-[#1877F2]/20 text-[#1877F2] group-hover:bg-[#1877F2] group-hover:text-white flex items-center justify-center text-2xl transition">
+            <i class="fa-brands fa-facebook-f"></i>
+          </div>
+          <div class="overflow-hidden">
+            <h3 class="font-bold text-white text-sm">Facebook Profile</h3>
+            <p class="text-xs text-slate-400 truncate">facebook.com/mobarok.yusuf</p>
+            <span class="text-[11px] text-gold-400 font-medium inline-flex items-center gap-1 mt-1">
+              Connect on Facebook <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://youtube.com/@mobarokhossen-c4j?si=xv26ZpR3iZfxOvHY" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 flex items-center gap-4 group">
+          <div class="w-12 h-12 rounded-xl bg-[#FF0000]/20 text-[#FF0000] group-hover:bg-[#FF0000] group-hover:text-white flex items-center justify-center text-2xl transition">
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+          <div class="overflow-hidden">
+            <h3 class="font-bold text-white text-sm">YouTube Channel</h3>
+            <p class="text-xs text-slate-400 truncate">@mobarokhossen-c4j</p>
+            <span class="text-[11px] text-gold-400 font-medium inline-flex items-center gap-1 mt-1">
+              Watch Walkthroughs <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-8 bg-navy-950 text-center text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-semibold text-white mb-1">Md. Mobarok Hossen — Data Analyst & ICT Specialist</p>
+      <p>© 2026 All Rights Reserved • Hosted on GitHub Pages (<a href="https://github.com/mobarok-71" target="_blank" class="text-gold-400 hover:underline">github.com/mobarok-71</a>)</p>
+    </div>
+  </footer>
+
+  <!-- Modal for Uploading / Adding New Project -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-navy-900 border border-gold-500/40 rounded-2xl max-w-lg w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
+        <h3 class="font-display text-lg font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-cloud-arrow-up text-gold-400"></i> Upload / Add New Project
+        </h3>
+        <button onclick="closeProjectModal()" class="text-slate-400 hover:text-white text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <form id="project-form" onsubmit="saveNewProject(event)" class="space-y-4 text-sm">
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Project Title *</label>
+          <input type="text" id="proj-title" required placeholder="e.g., Retail Sales & Profit Dashboard" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-white/15 text-white focus:border-gold-500 focus:outline-none" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Category / Tool *</label>
+            <select id="proj-category" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-white/15 text-white focus:border-gold-500 focus:outline-none">
+              <option value="Power BI">Power BI & DAX</option>
+              <option value="Excel">Microsoft Excel</option>
+              <option value="SQL">MySQL / SQL</option>
+              <option value="Python">Python & Pandas</option>
+              <option value="Design">Graphic Design / Web</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Tools Tags (Comma separated)</label>
+            <input type="text" id="proj-tags" placeholder="Power BI, DAX, ETL" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-white/15 text-white focus:border-gold-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Project Description *</label>
+          <textarea id="proj-desc" rows="3" required placeholder="Briefly describe the dataset, analysis methods, and business insights..." class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-white/15 text-white focus:border-gold-500 focus:outline-none"></textarea>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">GitHub Repo Link</label>
+            <input type="url" id="proj-github" placeholder="https://github.com/mobarok-71/..." value="https://github.com/mobarok-71" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-white/15 text-white focus:border-gold-500 focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Live / Google Drive / Video Link</label>
+            <input type="url" id="proj-demo" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-white/15 text-white focus:border-gold-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="flex justify-end gap-3 pt-3 border-t border-white/10">
+          <button type="button" onclick="closeProjectModal()" class="px-4 py-2 rounded-xl bg-white/10 text-slate-300 hover:text-white font-medium">Cancel</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold">Save Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const defaultProjects = [
+      {
+        title: "Sales Performance Analytics Dashboard",
+        category: "Power BI",
+        icon: "fa-chart-column",
+        iconColor: "text-yellow-400",
+        bgBadge: "bg-yellow-500/15 text-yellow-400",
+        desc: "End-to-end interactive Power BI dashboard built using Star Schema modeling, Power Query cleaning, and custom DAX measures (YoY/MoM growth, profit margin, regional KPIs).",
+        tags: ["Power BI", "DAX", "Power Query", "Data Modeling"],
+        github: "https://github.com/mobarok-71",
+        demo: "https://youtube.com/@mobarokhossen-c4j?si=xv26ZpR3iZfxOvHY"
+      },
+      {
+        title: "Personal Finance & Expense Analytics Dashboard",
+        category: "Excel",
+        icon: "fa-file-excel",
+        iconColor: "text-emerald-400",
+        bgBadge: "bg-emerald-500/15 text-emerald-400",
+        desc: "Dynamic Microsoft Excel dashboard tracking income, expense categories, savings rate, and monthly variance using PivotTables, Slicers, and conditional KPI indicators.",
+        tags: ["MS Excel", "PivotTables", "Slicers", "KPI Reporting"],
+        github: "https://github.com/mobarok-71",
+        demo: "https://youtube.com/@mobarokhossen-c4j?si=xv26ZpR3iZfxOvHY"
+      },
+      {
+        title: "Power Query: 20 Real-World Data Cleaning Solutions",
+        category: "Power Query",
+        icon: "fa-gears",
+        iconColor: "text-amber-400",
+        bgBadge: "bg-amber-500/15 text-amber-400",
+        desc: "Practical ETL project solving 20 messy dataset challenges including Append/Merge queries, unpivoting columns, custom conditional columns, and automated refresh workflows.",
+        tags: ["Power Query", "ETL", "Data Cleaning", "Excel"],
+        github: "https://github.com/mobarok-71",
+        demo: ""
+      },
+      {
+        title: "Relational Database & MySQL Analytical Queries",
+        category: "SQL",
+        icon: "fa-database",
+        iconColor: "text-sky-400",
+        bgBadge: "bg-sky-500/15 text-sky-400",
+        desc: "Designed normalized multi-table schemas and executed advanced SQL analytics using JOINs, CTEs, Subqueries, CASE WHEN, and Window Functions (RANK, ROW_NUMBER, LAG/LEAD).",
+        tags: ["MySQL", "Window Functions", "CTEs", "SQL Joins"],
+        github: "https://github.com/mobarok-71",
+        demo: ""
+      }
+    ];
+
+    function getCategoryMeta(cat) {
+      const map = {
+        "Power BI": { icon: "fa-chart-column", iconColor: "text-yellow-400", bgBadge: "bg-yellow-500/15 text-yellow-400" },
+        "Excel": { icon: "fa-file-excel", iconColor: "text-emerald-400", bgBadge: "bg-emerald-500/15 text-emerald-400" },
+        "SQL": { icon: "fa-database", iconColor: "text-sky-400", bgBadge: "bg-sky-500/15 text-sky-400" },
+        "Python": { icon: "fa-brands fa-python", iconColor: "text-blue-400", bgBadge: "bg-blue-500/15 text-blue-400" },
+        "Design": { icon: "fa-palette", iconColor: "text-pink-400", bgBadge: "bg-pink-500/15 text-pink-400" }
+      };
+      return map[cat] || { icon: "fa-folder-open", iconColor: "text-gold-400", bgBadge: "bg-gold-500/15 text-gold-400" };
+    }
+
+    function renderProjects() {
+      const saved = JSON.parse(localStorage.getItem('mobarok_projects') || '[]');
+      const allProjects = [...saved, ...defaultProjects];
+      const grid = document.getElementById('projects-grid');
+
+      grid.innerHTML = allProjects.map((p, index) => {
+        const iconClass = p.icon.startsWith('fa-brands') ? p.icon : `fa-solid ${p.icon}`;
+        const isCustom = index < saved.length;
+        return `
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg ${p.bgBadge} text-xs font-bold">
+                  <i class="${iconClass}"></i> ${p.category}
+                </span>
+                <div class="flex items-center gap-2">
+                  ${isCustom ? `<button onclick="deleteCustomProject(${index})" title="Remove Project" class="w-8 h-8 rounded-lg bg-rose-500/15 text-rose-400 hover:bg-rose-500 hover:text-white flex items-center justify-center text-xs transition"><i class="fa-solid fa-trash"></i></button>` : ''}
+                  ${p.github ? `<a href="${p.github}" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-gold-500 hover:text-navy-950 text-white flex items-center justify-center transition"><i class="fa-brands fa-github text-base"></i></a>` : ''}
+                  ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" title="Live Demo / Video" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-gold-500 hover:text-navy-950 text-white flex items-center justify-center transition"><i class="fa-solid fa-arrow-up-right-from-square text-sm"></i></a>` : ''}
+                </div>
+              </div>
+
+              <h3 class="font-display text-xl font-bold text-white mb-2">${p.title}</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-4">${p.desc}</p>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-3 border-t border-white/10">
+              ${p.tags.map(t => `<span class="px-2.5 py-1 rounded-md bg-navy-950 text-slate-300 border border-white/10 text-xs font-medium">${t}</span>`).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openProjectModal() {
+      document.getElementById('project-modal').classList.remove('hidden');
+    }
+
+    function closeProjectModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+    }
+
+    function saveNewProject(e) {
+      e.preventDefault();
+      const title = document.getElementById('proj-title').value.trim();
+      const category = document.getElementById('proj-category').value;
+      const tagsRaw = document.getElementById('proj-tags').value.trim();
+      const desc = document.getElementById('proj-desc').value.trim();
+      const github = document.getElementById('proj-github').value.trim();
+      const demo = document.getElementById('proj-demo').value.trim();
+
+      const meta = getCategoryMeta(category);
+      const tags = tagsRaw ? tagsRaw.split(',').map(s => s.trim()).filter(Boolean) : [category];
+
+      const newProj = {
+        title,
+        category,
+        icon: meta.icon,
+        iconColor: meta.iconColor,
+        bgBadge: meta.bgBadge,
+        desc,
+        tags,
+        github,
+        demo
+      };
+
+      const saved = JSON.parse(localStorage.getItem('mobarok_projects') || '[]');
+      saved.unshift(newProj);
+      localStorage.setItem('mobarok_projects', JSON.stringify(saved));
+
+      document.getElementById('project-form').reset();
+      closeProjectModal();
+      renderProjects();
+    }
+
+    function deleteCustomProject(idx) {
+      const saved = JSON.parse(localStorage.getItem('mobarok_projects') || '[]');
+      saved.splice(idx, 1);
+      localStorage.setItem('mobarok_projects', JSON.stringify(saved));
+      renderProjects();
+    }
+
+    function filterSkills(sem) {
+      const cards = document.querySelectorAll('.skill-card');
+      const tabs = document.querySelectorAll('.skill-tab');
+
+      tabs.forEach(tab => {
+        tab.classList.remove('bg-gold-500', 'text-navy-950');
+        tab.classList.add('text-slate-300');
+      });
+
+      const activeBtn = document.getElementById(`btn-${sem}`);
+      activeBtn.classList.add('bg-gold-500', 'text-navy-950');
+      activeBtn.classList.remove('text-slate-300');
+
+      cards.forEach(card => {
+        if (sem === 'all' || card.dataset.sem === sem) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    renderProjects();
+  </script>
+</body>
+</html>
